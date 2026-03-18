@@ -1,8 +1,9 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main//UnionClef-Wiki.md](https://github.com/3ndetz/unionclef/blob/main//UnionClef-Wiki.md)
+> Source: [https://github.com/3ndetz/unionclef/blob/main//README.md](https://github.com/3ndetz/unionclef/blob/main//README.md)
 
 
 
 
+# UnionClef Wiki
 
 Unified monorepo: altoclef (bot) + shredder (pathfinding v2) + tungsten (A* movement).
 
