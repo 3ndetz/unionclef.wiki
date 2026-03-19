@@ -23,6 +23,11 @@ github.token=ghp_your_token_here
 
 ## Release-Guide-Guide-Guide workflow
 
+### 0. Write Release-Guide-Guide notes
+
+Edit `docs/Release-Guide-Guides/latest.md` — this file is automatically included as the
+GitHub Release-Guide-Guide body. Benchmarks, tables, whatever you want.
+
 ### 1. Tag
 
 ```bash
