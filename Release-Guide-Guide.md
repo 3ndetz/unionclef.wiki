@@ -25,8 +25,9 @@ github.token=ghp_your_token_here
 
 ### 0. Write Release-Guide-Guide notes
 
-Edit `docs/Release-Guide-Guides/latest.md` — this file is automatically included as the
-GitHub Release-Guide-Guide body. Benchmarks, tables, whatever you want.
+Create `docs/Release-Guide-Guides/<version>.md` (e.g. `docs/Release-Guide-Guides/0.20.3.md`) —
+gradle reads it as the GitHub Release-Guide-Guide body based on `mod_version` from
+`gradle.properties`. Falls back to `latest.md` if no versioned file found.
 
 ### 1. Tag
 
