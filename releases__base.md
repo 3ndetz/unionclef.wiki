@@ -1,12 +1,12 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guide-Guides/base.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guide-Guides/base.md)
+> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/base.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/base.md)
 
 
 
 
 ## Installation
 
-1. Install [Fabric Loader](https://fabricmc.net/) for the Minecraft version listed in the Release-Guide-Guide title
-2. Drop the Release-Guide-Guide JAR into your `.minecraft/mods/` folder
+1. Install [Fabric Loader](https://fabricmc.net/) for the Minecraft version listed in the Release-Guide title
+2. Drop the Release-Guide JAR into your `.minecraft/mods/` folder
 3. Launch Minecraft
 
 No separate baritone install needed — everything is bundled.

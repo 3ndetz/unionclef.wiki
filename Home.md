@@ -11,8 +11,8 @@ Unified monorepo: altoclef (bot) + shredder (pathfinding v2) + tungsten (A* move
 
 ## Getting Started
 
-- [Development-Guidement-Guidement-Guidement Guide](Development-Guidement-Guidement-Guide) — build, run, debug, hot-swap
-- [Release-Guide-Guide-Guide Guide](Release-Guide-Guide-Guide) — versioning, tagging, publishing JARs
+- [Development-Guidement Guide](Development-Guide) — build, run, debug, hot-swap
+- [Release-Guide Guide](Release-Guide) — versioning, tagging, publishing JARs
 - [Multi-versioning Guide](Multi-versioning-Guide) — preprocessor setup for multiple MC versions
 
 ## Modules
@@ -21,7 +21,7 @@ Unified monorepo: altoclef (bot) + shredder (pathfinding v2) + tungsten (A* move
 
 - [Autojoin](Autojoin------) — auto-joining minigames on servers
 
-## AI Development-Guidement-Guidement-Guidement
+## AI Development-Guidement
 
 - [Progress](Progress) — current AI task progress (IPI methodology)
 - [AI Docs Format](AI-Progress-Documentation) — how progress files are structured
