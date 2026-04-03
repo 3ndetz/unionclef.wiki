@@ -22,7 +22,9 @@ AltoCef (@prefix):
 
 ## Changes
 
-### Tungsten: anti-cheat rotation
+### Tungsten: synced with [upstream](https://github.com/Hackerokuz/Tungsten/Release-Guides/tag/Tungsten-BETA-1.0.0)
+
+### Tungsten: new rotations
 
 Rotation in PathExecutor now goes through `changeLookDirection` which
 rounds yaw/pitch deltas to integer mouse pixel increments before
