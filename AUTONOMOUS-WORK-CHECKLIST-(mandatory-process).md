@@ -191,7 +191,7 @@ next to it**. A green tick for its own sake is forbidden.
     correct) is mandatory, otherwise working flat breaks.
   - combat change → `pvp_test`, `multitarget_test`, `runaway_test`, `shield_test`.
   - break/place change → `break_test`, `place_test`, `protect_test`, `worldedit_test`.
-- **Canary:** keep one known-good case as a regression indicator (for navigation that's
+- **Canary:** keep one known-good case as a regression indicator (for ----- that's
   course A — the continuous staircase; if A breaks, you broke something).
 
 ### 5.3 Overall sanity / common sense

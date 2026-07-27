@@ -51,7 +51,7 @@ Worse, the task was *already implemented elsewhere in the repo* and I never look
   compensating for a pathfinder that was never given the route.
 - **AUTONOMOUS-WORK-CHECKLIST-(mandatory-process) phase 3 (assess the code before writing any).** A `grep` for existing block-path-hint
   plumbing would have found `TungstenBridge` on day one and saved the whole detour.
-- **Measure the thing you are fixing.** I profiled flat-arena navigation and reported an fps win
+- **Measure the thing you are fixing.** I profiled flat-arena ----- and reported an fps win
   while the real chase ran at ~1 fps; the owner had to tell me from a video.
 - **Honest reporting.** I once reported `allround` as "switched to the sword and finished him" from
   a criterion that never checked deaths — the bot had died four times. Criteria now gate on deaths.
@@ -63,7 +63,7 @@ Worse, the task was *already implemented elsewhere in the repo* and I never look
 | `PlayerFit` (real 0.6×1.8 body vs real VoxelShapes) | Passability was an XZ **area** test with height discarded; slab-capped 1.5-block gaps were planned through. It is the last word in the legacy search too. Test: `slab_hole`. |
 | Perf: air/full-cube fast classification, `MIN_PRIORITY` search threads, 1 ms yield per 256 expansions, producer-side render gating | Measured 1 fps → 9–17 during a real chase; renderers were built even with visualisation off. |
 | `snapToSupport` (search start from a block edge) | The start cell was the floored entity centre; standing on a lip rooted the search in mid-air. |
-| Drift abort no longer sets `PATHFINDER.stop` | One replay mismatch used to kill the whole navigation; the bot then stood for minutes. |
+| Drift abort no longer sets `PATHFINDER.stop` | One replay mismatch used to kill the whole -----; the bot then stood for minutes. |
 | Bow lead from position deltas, `WeaponSelector`, `getPerfStats`/`resetTungstenConfig`/`respawnPlayer` | Real bugs (remote players report ~0 velocity; punk swung a bow; persisted config shadowed shipped defaults). |
 | `uctest` suite + scenarios (`slab_hole`, land/swim verification, death gates) | The suite is what caught every one of these mistakes, including the bench that ran in an ocean. |
 
@@ -71,7 +71,7 @@ Worse, the task was *already implemented elsewhere in the repo* and I never look
 
 `blockCell` / `blockArea` / the BLOCKED map, `planEscape` + `MAX_FALL_OVERRIDE`, all three jam
 watchdogs and their anchors/counters, the "local climb physics leg" and its cooldown, and the
-walker's second navigation of the fast route. Roughly 200 lines of situational compensation.
+walker's second ----- of the fast route. Roughly 200 lines of situational compensation.
 
 ## Current honest state
 

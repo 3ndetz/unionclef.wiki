@@ -213,7 +213,7 @@ everything the user is actually asking for.
 
 Chain, all verified in source:
 
-1. `PunkPlayerTask.enterCombat()` (`PunkPlayerTask.java:214-220`) **hard-stops all navigation**:
+1. `PunkPlayerTask.enterCombat()` (`PunkPlayerTask.java:214-220`) **hard-stops all -----**:
    `PATHFINDER.stop.set(true)`, `EXECUTOR.stop = true`, `FollowEntityTask.stop()`. In COMBAT mode
    the only thing that can move the bot is `CombatController.combatMove`.
 2. `combatMove` (`CombatController.java:138-142`) presses forward only when `dist > 3.4` and back
