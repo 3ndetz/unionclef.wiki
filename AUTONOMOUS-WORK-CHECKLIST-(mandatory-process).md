@@ -1,22 +1,22 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main//AUTONOMOUS-WORK-CHECKLIST-(mandatory-process).md](https://github.com/3ndetz/unionclef/blob/main//AUTONOMOUS-WORK-CHECKLIST-(mandatory-process).md)
+> Source: [https://github.com/3ndetz/unionclef/blob/main//AUTONOMOUS-WORK-How-to-work-here-(mandatory-process).md](https://github.com/3ndetz/unionclef/blob/main//AUTONOMOUS-WORK-How-to-work-here-(mandatory-process).md)
 
 
 
 
 
-> Rule #0: **WORK ONLY BY THIS AUTONOMOUS-WORK-CHECKLIST-(mandatory-process).** No phase is skipped.
+> Rule #0: **WORK ONLY BY THIS AUTONOMOUS-WORK-How-to-work-here-(mandatory-process).** No phase is skipped.
 > The most important phase is **TESTING** (phase 5): a real, battle-grade check of
 > YOUR function + adjacent functions — never "green noise". A task with no test is
 > NOT done.
 >
-> Rule #0.1 (language): **ALL instructions / docs / AUTONOMOUS-WORK-CHECKLIST-(mandatory-process)s / code comments are
+> Rule #0.1 (language): **ALL instructions / docs / AUTONOMOUS-WORK-How-to-work-here-(mandatory-process)s / code comments are
 > written in ENGLISH.** (Existing Russian in the repo stays as-is; new instructional
 > text is English.) See AGENTS.md.
 
 This file is the single source of truth for the process. `AGENTS.md` links here.
 Related docs: `AGENTS.md` (project rules), `TODOS.md` (global goals),
-`docs/ai/progress.md` (detailed IPI progress), `docs/Release-Guide.md` (how to Release-Guide),
-`docs/Development-Guide.md` (build/run/stand).
+`docs/ai/progress.md` (detailed IPI progress), `docs/Release-Guide-Guide.md` (how to Release-Guide-Guide),
+`docs/Development-Guidement-Guide.md` (build/run/stand).
 
 ---
 
@@ -44,7 +44,7 @@ Related docs: `AGENTS.md` (project rules), `TODOS.md` (global goals),
   - implementation steps (Investigate → Plan → Implement),
   - a **TESTING stage** (targeted test + adjacent-function regression — phase 5),
   - an **AUDIT stage** (phase 6),
-  - a **Release-Guide stage** (phase 7, if applicable),
+  - a **Release-Guide-Guide stage** (phase 7, if applicable),
   - a **TRANSITION-to-next-task stage** (checkpoint — phase 8).
   Track progress on it (update statuses). `docs/ai/progress.md` is the detailed IPI log.
 
@@ -89,18 +89,18 @@ Nothing is "done" without a battle test on the `deploy/` stand. In short:
 - If the feature was NOT achieved — do not pass it off as done. Either finish it, or
   honestly revert to stable and document the reason and next step.
 
-### Phase 7 — Release-Guide (tested, stable work only)
-Full guide — **`docs/Release-Guide.md`**. In short:
-1. Notes `docs/Release-Guides/<mod_version>.md` (test results, known bugs, HOW to test the new
+### Phase 7 — Release-Guide-Guide (tested, stable work only)
+Full guide — **`docs/Release-Guide-Guide.md`**. In short:
+1. Notes `docs/Release-Guide-Guides/<mod_version>.md` (test results, known bugs, HOW to test the new
    features — which commands to run).
 2. Bump `mod_version` in `gradle.properties`.
-3. `gradlew githubRelease-Guide` (the only way; tags + publishes + attaches the JAR).
-- Release-Guide accumulated STABLE work regularly. Don't hoard, don't Release-Guide raw work.
+3. `gradlew githubRelease-Guide-Guide` (the only way; tags + publishes + attaches the JAR).
+- Release-Guide-Guide accumulated STABLE work regularly. Don't hoard, don't Release-Guide-Guide raw work.
 
 ### Phase 8 — CHECKPOINT and NEXT TASK
 - Record progress: tick it in `TODOS.md`, detail it in `docs/ai/progress.md`.
 - TG notification (`PushNotification`) if this is a milestone the user would want now.
-- **MILESTONE ≠ STOP (user 2026-07-23).** Reaching a milestone (a fix Release-Guided + validated)
+- **MILESTONE ≠ STOP (user 2026-07-23).** Reaching a milestone (a fix Release-Guide-Guided + validated)
   is NOT a stop and NOT "report and wait". At every milestone: (1) run an **AUDIT regression
   test** of it (guard against regressions), then (2) IMMEDIATELY pick the next-priority task
   and start a **fresh, thorough, full focused pass** — seamlessly. NEW tasks that emerged
@@ -115,7 +115,7 @@ Full guide — **`docs/Release-Guide.md`**. In short:
   needed for decisions or tests. Doubt on a hard task is NOT a reason to defer or stop —
   it is a reason to **test MORE thoroughly** on the stand and finish. "Risky /
   multi-session / regression-prone" are NOT reasons to leave a TODO item — decompose it,
-  do a focused pass, test to green, Release-Guide. Only a truly-all-closed TODO (incl. child /
+  do a focused pass, test to green, Release-Guide-Guide. Only a truly-all-closed TODO (incl. child /
   emerging tasks) or hardware failure ends the loop.
 - ⛔⛔ **VERIFY WITH EYES (SCREENSHOT/FRAMES) + LOGS BEFORE CLAIMING OR SENDING — MANDATORY
   (user 2026-07-24, after I sent broken videos unwatched).** NEVER claim a demo/test works, and
@@ -135,7 +135,7 @@ Full guide — **`docs/Release-Guide.md`**. In short:
   reads Russian; TG reports are always Russian, user 2026-07-24):
   `python C:/repos/pet/mineswarm/game/cristalix/tg_report.py <text_file>` (reads
   `TG_BOT_TOKEN`/`OPERATOR_CHAT_ID` from `mineswarm/.env`; never print the token). The
-  report states: what was done + Release-Guides, the status of EVERY TODO item, and — if the
+  report states: what was done + Release-Guide-Guides, the status of EVERY TODO item, and — if the
   stop is NOT "everything closed" — EXACTLY why and what blocked a focused pass on the
   next task.
 
@@ -143,26 +143,26 @@ Full guide — **`docs/Release-Guide.md`**. In short:
 
 ## ⛔ IRON RULES (never break)
 
-1. **Work ONLY by this AUTONOMOUS-WORK-CHECKLIST-(mandatory-process).** All phases, in order.
+1. **Work ONLY by this AUTONOMOUS-WORK-How-to-work-here-(mandatory-process).** All phases, in order.
 2. **Stop only on hardware failure or when ALL tasks are done.** A user's priority
    choice, the user's harsh tone, a "convenient checkpoint" — are **NOT** reasons to
    stop. User affect = amplify the error's priority, not a reason to halt.
 3. **TESTING IS MANDATORY FOR EVERYTHING** — your function + adjacent, battle-grade, not
-   noise. Without a test the task is not closed and is not Release-Guided.
+   noise. Without a test the task is not closed and is not Release-Guide-Guided.
 4. **Every task — fully and thoroughly.** Not "fast", not a half-measure, not a hack.
 5. **Do not dump unrelated changes into one commit.** Atomicity.
 6. **Solve in the core, no Scripting--Test-Automation/fallbacks.** Tungsten-first, do not import baritone.
 7. **git discipline:** before work `fetch` + `pull --rebase`; after every atomic commit
    `push`; at the end a clean `git status -sb`, nothing unpushed.
 8. **Author = owner, no `Co-Authored-By`.** No emoji in UIs (only in prose).
-9. **All instructions / docs / AUTONOMOUS-WORK-CHECKLIST-(mandatory-process)s / code comments in ENGLISH.**
+9. **All instructions / docs / AUTONOMOUS-WORK-How-to-work-here-(mandatory-process)s / code comments in ENGLISH.**
 10. If a phase fails (red test) — **fix it or revert to stable**, don't leave it broken
     and don't build on top of a regression.
 11. **Discovering work mid-task = EXPAND the plan and do a full focused pass, never a
     "tail".** If the work reveals that a task needs a deeper/focused effort, or uncovers a
     NEW task or a needed experiment: IMMEDIATELY add the goal(s) + an experiment plan to
     `TODOS.md`, assign the priority yourself, decompose it in your own TODO tool, and do a
-    proper THOROUGH pass on it — the full AUTONOMOUS-WORK-CHECKLIST-(mandatory-process) (implement → test → audit → Release-Guide).
+    proper THOROUGH pass on it — the full AUTONOMOUS-WORK-How-to-work-here-(mandatory-process) (implement → test → audit → Release-Guide-Guide).
     There is no "marathon", no "tail", no "leftover for later", no shallow surface work.
     Every discovered task gets the same complete treatment. "This needs a focused effort"
     is an instruction to START that focused effort now, not to stop.
@@ -219,8 +219,8 @@ next to it**. A green tick for its own sake is forbidden.
   Don't confuse flakiness with a real code failure.
 
 ### 5.5 Record the results
-- Test outcomes (what PASS/FAIL, numbers, known gaps, how to reproduce) → Release-Guide notes
-  `docs/Release-Guides/<ver>.md` and `docs/ai/progress.md`. So the next Claude doesn't guess.
+- Test outcomes (what PASS/FAIL, numbers, known gaps, how to reproduce) → Release-Guide-Guide notes
+  `docs/Release-Guide-Guides/<ver>.md` and `docs/ai/progress.md`. So the next Claude doesn't guess.
 
 ---
 
@@ -228,8 +228,8 @@ next to it**. A green tick for its own sake is forbidden.
 - Project rules and tone: **`AGENTS.md`**
 - Global goals: **`TODOS.md`**
 - IPI progress / format: **`docs/ai/progress.md`**, `docs/ai/readme.md`
-- Release-Guide: **`docs/Release-Guide.md`**
-- Build/run/stand: **`docs/Development-Guide.md`**, `deploy/`
+- Release-Guide-Guide: **`docs/Release-Guide-Guide.md`**
+- Build/run/stand: **`docs/Development-Guidement-Guide.md`**, `deploy/`
 
 ## 🏁 FINAL GOAL OF THE WHOLE PLAN
 When ALL `TODOS.md` tasks are done and **thoroughly tested**, and all repo issues/PRs are

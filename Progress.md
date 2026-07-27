@@ -56,7 +56,7 @@ Release-GuideD + VERIFIED (gh Release-Guide asset confirmed):
   the tungsten executor break queue (same as @goto's wall-clear). diag_mine PASS (3-block wall mined),
   break_test 4/4. NB the "method does not exist" chase was NOT a stale cache — `getEntityPos()` is
   1.21.11-only yarn and broke `:1.21.1:compileJava` (shared src compiles for every version), leaving
-  the 1.21.11 jar stale; fixed to version-safe `getPos()`. AUTONOMOUS-WORK-CHECKLIST-(mandatory-process) gained a stale-jar-verify note.
+  the 1.21.11 jar stale; fixed to version-safe `getPos()`. How-to-work-here gained a stale-jar-verify note.
 - **v0.52.0 FOLLOW LIVE-A fix** (the user's URGENT item): @follow / any follow / combat approach now
   CHASES a moving target instead of standing still / lagging ~30 blocks. Stand: follow_altoclef avg
   dist 30->1.4, follow_test avg 2.2, pvp_moving PASS (combat approach shares the engine — first hit

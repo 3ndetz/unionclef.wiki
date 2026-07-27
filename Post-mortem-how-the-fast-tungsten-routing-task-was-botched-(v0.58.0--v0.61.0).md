@@ -49,7 +49,7 @@ Worse, the task was *already implemented elsewhere in the repo* and I never look
 - **AGENTS.md: solve in the CORE, no reactive band-aids, no situational hardcode.** The watchdog /
   blacklist / escape layer is exactly the forbidden pattern: state outside the pathfinder
   compensating for a pathfinder that was never given the route.
-- **AUTONOMOUS-WORK-CHECKLIST-(mandatory-process) phase 3 (assess the code before writing any).** A `grep` for existing block-path-hint
+- **How-to-work-here phase 3 (assess the code before writing any).** A `grep` for existing block-path-hint
   plumbing would have found `TungstenBridge` on day one and saved the whole detour.
 - **Measure the thing you are fixing.** I profiled flat-arena ----- and reported an fps win
   while the real chase ran at ~1 fps; the owner had to tell me from a video.

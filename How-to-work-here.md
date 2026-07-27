@@ -1,0 +1,130 @@
+> Source: [https://github.com/3ndetz/unionclef/blob/main//How-to-work-here.md](https://github.com/3ndetz/unionclef/blob/main//How-to-work-here.md)
+
+
+
+
+
+One loop. Repeated forever, autonomously, with no pause between iterations.
+
+```
+AUDIT -> PLAN -> FIX -> TEST -> VIDEO -> ASSESS -> REPORT -> next iteration
+```
+
+No questions to the user between steps. He sets big goals; he does not adjudicate details.
+
+Language rule: instructional text and code comments are written in ENGLISH (AGENTS.md).
+
+---
+
+## 0. Where we are actually going
+
+**END GOAL: `@gamer` plays the WHOLE game on tungsten, and `baritone`/`shredder` are
+deleted from the project.**
+
+Everything else is a step toward that. Work that does not move toward it is not needed.
+
+Progress is measured by the courses — not by feelings, not by reports:
+
+```
+python deploy/runner/run_suite.py nav      # -----, 10 courses
+python deploy/runner/run_suite.py pvp      # combat
+```
+
+The score IS "how far we got".
+
+---
+
+## 1. AUDIT — every iteration, before a single line of code
+
+⛔ **THE RULE: before fixing anything, PROVE BY EXPERIMENT that the code runs.**
+
+Breaking this rule on 2026-07-27 cost a whole session: a search engine was reworked while a
+different one drives the bot. It is cheap to check — pin a setting (`;settings <flag> false`)
+and look for the engine's fingerprint in the log (fingerprint table: [-----.md](-----)).
+
+Then:
+- Read the CODE, not the comments or the docs — both have been wrong repeatedly.
+- Every claim carries a `file:line` you actually opened. Cannot cite it? Write "unverified".
+- Distinguish: runs by default / gated off / dead / missing. **A dead flag is not a detail,
+  it is a missing feature** — that was the root cause four times in a row.
+
+## 2. PLAN
+
+- One iteration = one root cause. Fixing five things at once tells you nothing about which worked.
+- Fix in the CORE. Band-aids, hardcode and reactive timeouts are banned.
+- Never keep a duplicate engine "just in case" — that is exactly how four pathfinders appeared.
+
+## 3. FIX
+
+- Build: `.\gradlew.bat :1.21.11:build -x check` (via PowerShell).
+- Deploy ONLY with `sh deploy/deploy_jar.sh`.
+  Never copy by hand: the previous jar stays next to the new one, Fabric loads the wrong one,
+  and a whole before/after comparison runs against old code. This already happened.
+
+## 4. TEST
+
+- Run the target course AND the three green baselines (`nav_flat`, `nav_staircase`,
+  `nav_descend`) — otherwise you will not see a regression.
+- **One good run is not a result.** Run 5-6 times and report the rate (`4/6`).
+  Flaky is RED, not "mostly works".
+- Diagnose a failure from that run's log, never by guessing.
+
+## 5. VIDEO
+
+`--record` on the run, then:
+
+```
+python deploy/runner/tg_send.py --text-file report.txt clip.mp4
+```
+
+Send one per meaningful iteration. The clip is the evidence; a text verdict is not.
+
+## 6. ASSESS — mandatory, never skipped
+
+Right after the test, answer in writing:
+
+1. **Did the score move?** Was X/10, now Y/10. If unchanged — what moved in the numbers
+   (distance, time, falls)?
+2. **Which end goal did this advance, and by how much?**
+3. **Is this the right road?** Does it match the philosophy: core over band-aids, one engine
+   instead of three, primitives over policy, no server-specific hardcode?
+4. **Are we treading water?** Two iterations with no movement in the numbers = CHANGE THE
+   APPROACH, do not keep hammering the same spot.
+
+If (3) is "no" — revert (`git revert`, never delete) and rethink.
+
+## 7. REPORT
+
+- Commit and push immediately. Never leave unpushed commits.
+- Say what was broken, WHAT PROVED IT, and what changed — with numbers.
+- **Call red things red.** Partial success is "the course is still red, this much moved".
+  No victory is declared without runs.
+
+## 8. Next iteration — immediately
+
+Reaching a milestone is not a reason to stop. Close a root cause, take the next priority,
+start again from AUDIT.
+
+Stop only on: hardware failure, or everything in `TODOS.md` closed and tested.
+
+---
+
+## Hard bans
+
+- Never call something done without a stand run.
+- Never fix a symptom instead of the cause.
+- Never leave dead code, dead flags or duplicate engines.
+- Never hardcode a specific server / slot / coordinates.
+- Never put emoji in a user interface.
+- Never dress up a result — the user checks it on video.
+
+## Where things are
+
+| file | what for |
+|---|---|
+| [-----.md](-----) | engine map + log fingerprint table. Read FIRST when touching pathfinding |
+| [../TODOS.md](https://github.com/3ndetz/unionclef/blob/main/TODOS.md) | user's goals + critical register C0-C8 |
+| [ai/nav-baseline-2026-07-27.md](nav-suite--baseline-before-the-block-space-rework-(2026-07-27)) | course baseline |
+| [ai/audit-2026-07-27-tungsten-full.md](Full-audit--tungsten-in-the-mod-breakplace-plumbing-baritone-parity-combat-bot) | full tungsten audit |
+| `deploy/runner/` | stand, suites, video sending |
+| [Release-Guide.md](Release-Guide) | how to Release-Guide |
