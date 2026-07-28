@@ -26,7 +26,7 @@ Everything else is a step toward that. Work that does not move toward it is not 
 Progress is measured by the courses — not by feelings, not by reports:
 
 ```
-python deploy/runner/run_suite.py nav      # -----, 10 courses
+python deploy/runner/run_suite.py nav      # How-the-bot-moves--the-engine-map, 10 courses
 python deploy/runner/run_suite.py pvp      # combat
 ```
 
@@ -40,7 +40,7 @@ The score IS "how far we got".
 
 Breaking this rule on 2026-07-27 cost a whole session: a search engine was reworked while a
 different one drives the bot. It is cheap to check — pin a setting (`;settings <flag> false`)
-and look for the engine's fingerprint in the log (fingerprint table: [-----.md](-----)).
+and look for the engine's fingerprint in the log (fingerprint table: [How-the-bot-moves--the-engine-map.md](How-the-bot-moves--the-engine-map)).
 
 Then:
 - Read the CODE, not the comments or the docs — both have been wrong repeatedly.
@@ -88,8 +88,15 @@ Right after the test, answer in writing:
 2. **Which end goal did this advance, and by how much?**
 3. **Is this the right road?** Does it match the philosophy: core over band-aids, one engine
    instead of three, primitives over policy, no server-specific hardcode?
-4. **Are we treading water?** Two iterations with no movement in the numbers = CHANGE THE
-   APPROACH, do not keep hammering the same spot.
+4. **Are we treading water?** Two iterations with no movement in the numbers means the
+   APPROACH is wrong — **not** that the target is wrong.
+
+   ⛔ **CHANGING APPROACH IS NOT CHANGING TARGET.** You finish what you started: the course
+   goes green. Abandoning a half-done target and picking an easier one is forbidden — that
+   is how a project ends up with ten things at 80%. What changes is HOW you work it:
+   stop patching, stop guessing, go back and RE-READ the sources end to end until you can
+   explain the mechanism, then make ONE correct fix. Three failed patches mean you do not
+   yet understand the code — so go and read it, not write it.
 
 If (3) is "no" — revert (`git revert`, never delete) and rethink.
 
@@ -128,18 +135,19 @@ Always a log line, a number or a run, never reasoning:
 **7. The closing check — MANDATORY, copy it verbatim every time:**
 
 ```
-ПРОВЕРКА УСЛОВИЯ ОСТАНОВКИ:
-- Работа закончена по факту?         -> нет / да
-- Главная цель достигнута?           -> нет / да  (@gamer целиком на tungsten, baritone удалён)
-- Заказчик говорил останавливаться?  -> нет / да
-ВЫВОД: если хоть один ответ "нет" — условие остановки ПРОВАЛЕНО, работа продолжается
-        немедленно, следующая итерация начинается сразу.
+STOP CONDITION CHECK:
+- Is the work actually finished?        -> no / yes
+- Is the END GOAL reached?              -> no / yes  (@gamer plays the whole game on
+                                           tungsten, baritone deleted)
+- Did the customer say to stop?         -> no / yes
+VERDICT: if ANY answer is "no", the stop condition has FAILED — work continues
+         immediately and the next iteration starts at once.
 ```
 
 **Call red things red.** Partial success is "the course is still red, this much moved".
 No victory is ever declared without runs.
 
-**Never end a turn on the word "starting" / "начинаю".** Either the work is in the turn, or
+**Never end a turn on the word "starting".** Either the work is in the turn, or
 the sentence does not belong in it. A report is a checkpoint, not a stopping point.
 
 ## 7b. CONTEXT REFRESH — when it starts feeling hard, RE-READ. Do not wind down.
@@ -166,7 +174,7 @@ you guess, and guessing is what has cost this project entire sessions.
 
 Do this, in order, then continue:
 
-1. Re-read [-----.md](-----) — which engine does what, and the log fingerprints.
+1. Re-read [How-the-bot-moves--the-engine-map.md](How-the-bot-moves--the-engine-map) — which engine does what, and the log fingerprints.
 2. Re-read this How-to-work-here, phases 1 and 6.
 3. Re-read [../TODOS.md](https://github.com/3ndetz/unionclef/blob/main/TODOS.md) section 0 and the critical register — restate the END
    GOAL out loud: `@gamer` plays the whole game on tungsten, baritone deleted.
@@ -199,7 +207,7 @@ Stop only on: hardware failure, or everything in `TODOS.md` closed and tested.
 
 | file | what for |
 |---|---|
-| [-----.md](-----) | engine map + log fingerprint table. Read FIRST when touching pathfinding |
+| [How-the-bot-moves--the-engine-map.md](How-the-bot-moves--the-engine-map) | engine map + log fingerprint table. Read FIRST when touching pathfinding |
 | [../TODOS.md](https://github.com/3ndetz/unionclef/blob/main/TODOS.md) | user's goals + critical register C0-C8 |
 | [ai/nav-baseline-2026-07-27.md](nav-suite--baseline-before-the-block-space-rework-(2026-07-27)) | course baseline |
 | [ai/audit-2026-07-27-tungsten-full.md](Full-audit--tungsten-in-the-mod-breakplace-plumbing-baritone-parity-combat-bot) | full tungsten audit |
