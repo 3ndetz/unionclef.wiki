@@ -1236,7 +1236,7 @@ Stop only on: hardware failure, or everything in `TODOS.md` closed and tested.
 | file | what for |
 |---|---|
 | [How-the-bot-moves--the-engine-map.md](How-the-bot-moves--the-engine-map) | engine map + log fingerprint table. Read FIRST when touching pathfinding |
-| [../TODOS.md](https://github.com/3ndetz/unionclef/blob/main/TODOS.md) | user's goals + critical register C0-C8 |
+| [../TODOS.md](https://github.com/3ndetz/unionclef/blob/main/TODOS.md) | user's goals + critical register C0-C10 |
 | [ai/nav-baseline-2026-07-27.md](nav-suite--baseline-before-the-block-space-rework-(2026-07-27)) | course baseline |
 | [ai/audit-2026-07-27-tungsten-full.md](Full-audit--tungsten-in-the-mod-breakplace-plumbing-baritone-parity-combat-bot) | full tungsten audit |
 | `deploy/runner/` | stand, suites, video sending |
