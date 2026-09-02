@@ -143,7 +143,7 @@ Read this before building any movement mechanism. See also the rule this produce
 
 > **STATUS, checked 2026-09-02 — the biggest "audit predates the fix" case found this session.**
 > This section (written 2026-07-30) reads every finding against `PathExecutor.java`'s old
-> flag-based placement code. Since then, Units 1-3 of `docs/Porting-baritone-into-tungsten--the-audit-and-the-work-list-SPEC.md` landed a
+> flag-based placement code. Since then, Units 1-3 of `docs/Baritone--tungsten-placement-and-breaking-port-specification.md` landed a
 > SECOND, parallel execution system — `MovementQueue` running typed `Movement` objects
 > (`MovementTraverse`, `MovementPillar`) backed by `MovementHelperB` (an explicitly verbatim
 > port of baritone's `MovementHelper`, own doc comment: "nothing was re-derived, simplified or
@@ -653,12 +653,17 @@ None of this needs calling baritone (which is not compiled); every item is a sel
 >   `MovementHelperB.worldBorderCanPlaceAt` (a port of `BetterWorldBorder.canPlaceAt`) is real
 >   and IS consulted — inside `avoidBreaking` (`MovementHelperB.java:192-194`), which
 >   `getMiningDurationTicks` calls, which `FastPlanner.breakThrough` calls. So a BREAK candidate
->   outside the world border is already refused. Confirmed still missing for the other two move
->   kinds the original finding names: `PlaceRules.canPlace` has no border check at all (read in
->   full; only `allowPlace`, `isReplaceable`, deny zones, the protection hook), and the plain
->   cardinal walk in `step()` consults no border check either. World-HEIGHT bounds
->   remain genuinely `MISSING` everywhere — no `getBottomY`/`getHeight`/dimension-limit check
->   anywhere in `MovementHelperB` or `FastPlanner`, checked directly.
+>   outside the world border is already refused. **FIXED 2026-09-02, same pass** (commit `1cfbe21f`):
+>   placement had the same gap — `PlaceRules.canPlace` had no border check at all — closed by
+>   making `worldBorderCanPlaceAt` public and calling it from `PlaceRules.canPlace` right next to
+>   the existing `isReplaceable` gate, reusing the same ported implementation rather than a new
+>   copy. Strictly conservative (can only reject a placement outside the border, never accept a
+>   new one) and, like the rest of this document's landed fixes, read-and-reasoned rather than
+>   stand-verified. **Still genuinely missing**: the plain cardinal walk in `step()` consults no
+>   border check at all — walking near a border edge is unguarded even now, since neither
+>   `avoidBreaking` nor `PlaceRules` is on that path. World-HEIGHT bounds remain genuinely
+>   `MISSING` everywhere — no `getBottomY`/`getHeight`/dimension-limit check anywhere in
+>   `MovementHelperB` or `FastPlanner`, checked directly.
 > - **STILL OPEN**: `FastPlanner.STATE_CACHE` is still a boxed `HashMap<Long,BlockState>`
 >   (`ThreadLocal.withInitial(java.util.HashMap::new)`) — the audit's "autobox a Long on every
 >   read" finding holds for this specific cache.
@@ -997,7 +1002,7 @@ another variation on aiming from where the bot already stands.
 
 ⛔ THAT NEXT PASS HAPPENED, CONFIRMED 2026-09-02 — this section is otherwise accurate but stops
 one step short of the current state. `MovementTraverse.java` (`tungsten/path/movements/`, not
-`PathExecutor`/`BridgeTask`/`PillarTask` — see `docs/Porting-baritone-into-tungsten--the-audit-and-the-work-list-SPEC.md`'s Units 1-3) carries
+`PathExecutor`/`BridgeTask`/`PillarTask` — see `docs/Baritone--tungsten-placement-and-breaking-port-specification.md`'s Units 1-3) carries
 exactly the manoeuvre described above: `wasTheBridgeBlockAlwaysThere` gates the sprint (`:153,
 390,410`), `MOVE_BACK` is set in the backplace branch (`:419,476`), and the swapped-argument
 `calcRotationFromVec3d(dest, playerHead, ...)` — facing back up the bridge, not forward down at
