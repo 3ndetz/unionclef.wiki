@@ -21,7 +21,7 @@
   секция, находка "throwaway-block accounting") всё ещё открыта отдельно.
 - **Ступень 3 (установка блоков как ход) — сделана**, тоже другим путём: не «в PathExecutor по
   образцу майнинга», как здесь написано, а через более новую систему `MovementQueue`/
-  `MovementTraverse`/`MovementHelperB` (`docs/Porting-baritone-into-tungsten--the-audit-and-the-work-list-SPEC.md`, Units 1-3), которой не
+  `MovementTraverse`/`MovementHelperB` (`docs/Baritone--tungsten-placement-and-breaking-port-specification.md`, Units 1-3), которой не
   существовало на момент написания этого документа. `FastPlanner.placeAcross`/`pillarUp` —
   ровно «block-space дети «поставить блок и встать»» с реальной ценой; прицел в грань + ПКМ —
   `RealPlacement`/`MovementHelperB.attemptToPlaceABlock`. Проверено этой же сессией
