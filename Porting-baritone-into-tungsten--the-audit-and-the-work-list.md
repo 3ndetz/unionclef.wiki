@@ -152,7 +152,7 @@ Read this before building any movement mechanism. See also the rule this produce
 
 > **STATUS, checked 2026-09-02 — the biggest "audit predates the fix" case found this session.**
 > This section (written 2026-07-30) reads every finding against `PathExecutor.java`'s old
-> flag-based placement code. Since then, Units 1-3 of `docs/Porting-baritone-into-tungsten--the-audit-and-the-work-list-SPEC.md` landed a
+> flag-based placement code. Since then, Units 1-3 of `docs/Baritone--tungsten-placement-and-breaking-port-specification.md` landed a
 > SECOND, parallel execution system — `MovementQueue` running typed `Movement` objects
 > (`MovementTraverse`, `MovementPillar`) backed by `MovementHelperB` (an explicitly verbatim
 > port of baritone's `MovementHelper`, own doc comment: "nothing was re-derived, simplified or
@@ -1036,7 +1036,7 @@ another variation on aiming from where the bot already stands.
 
 ⛔ THAT NEXT PASS HAPPENED, CONFIRMED 2026-09-02 — this section is otherwise accurate but stops
 one step short of the current state. `MovementTraverse.java` (`tungsten/path/movements/`, not
-`PathExecutor`/`BridgeTask`/`PillarTask` — see `docs/Porting-baritone-into-tungsten--the-audit-and-the-work-list-SPEC.md`'s Units 1-3) carries
+`PathExecutor`/`BridgeTask`/`PillarTask` — see `docs/Baritone--tungsten-placement-and-breaking-port-specification.md`'s Units 1-3) carries
 exactly the manoeuvre described above: `wasTheBridgeBlockAlwaysThere` gates the sprint (`:153,
 390,410`), `MOVE_BACK` is set in the backplace branch (`:419,476`), and the swapped-argument
 `calcRotationFromVec3d(dest, playerHead, ...)` — facing back up the bridge, not forward down at
