@@ -23,7 +23,7 @@ accumulation "limitation" under Block Breaking below was fixed for the primary s
 directly this session, `docs/Porting-baritone-into-tungsten--the-audit-and-the-work-list.md`'s COST MODELS section) though this document still
 describes it as an open long-term problem. **Treat every unmarked verdict below as a claim about
 the OLD system, not the one that ships today** — `docs/Porting-baritone-into-tungsten--the-audit-and-the-work-list.md` and
-`docs/Baritone--tungsten-placement-and-breaking-port-specification.md` are the current, actively-checked sources for the primary planner's
+`docs/Porting-baritone-into-tungsten--the-audit-and-the-work-list-SPEC.md` are the current, actively-checked sources for the primary planner's
 actual surface-handling gaps.
 
 ---
