@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.84.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.84.0.md)
-
-
-
+> Source: [docs/releases/0.84.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.84.0.md)
 
 ## The knockback predictor never hit the ground, so the retreat stage was on for the whole fight
 
@@ -95,9 +92,9 @@ The reasoning now lives at each site so a later pass does not "fix" them.
   state where the flee branch bids. The guard is never narrower than the test it guards, and beyond
   12.0 there is no flee bid to decline.
 - **"Register `ProjectileDodge` in the `tungsten$driving` predicate."** That predicate has one
-  consumer — the leaked-input Release-Guide — and it touches only sneak/attack/use. `ProjectileDodge`
+  consumer — the leaked-input release — and it touches only sneak/attack/use. `ProjectileDodge`
   presses only WASD and sprint, so registering it would not affect a single key it owns. Its own
-  Release-Guide already exists, which is the stronger arrangement anyway.
+  release already exists, which is the stronger arrangement anyway.
 
 ## Also in this build, switched off
 
@@ -111,7 +108,7 @@ It is **unmeasured** and ships off deliberately, to be judged as a pinned same-s
 (`run_suite.py --pin combatHoldContactOnShooter=true`) on arrows landed rather than on pass count.
 Zombies and players take the byte-identical old path, so nothing else in the suites can move.
 
-## How-to-work-here rule added
+## Checklist rule added
 
 **4n — a gate that tests for an absence can be satisfied by things that are not success.** Enumerate
 every way the observable can occur without the behaviour under test; prefer removing the

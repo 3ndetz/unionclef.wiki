@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main//README.md](https://github.com/3ndetz/unionclef/blob/main//README.md)
-
-
-
+> Source: [docs/README.md](https://github.com/3ndetz/unionclef/blob/main/docs/README.md)
 
 # UnionClef Wiki
 
@@ -13,17 +10,17 @@ Unified monorepo: altoclef (bot) + tungsten (A* movement, the only compiled path
 
 ## Getting Started
 
-- [Development-Guidement Guide](Development-Guide) — build, run, debug, hot-swap
-- [Release-Guide Guide](Release-Guide) — versioning, tagging, publishing JARs
-- [Multi-versioning Guide](Multi-versioning-Guide) — preprocessor setup for multiple MC versions
+- [Development Guide](DEVELOP) — build, run, debug, hot-swap
+- [Release Guide](RELEASE) — versioning, tagging, publishing JARs
+- [Multi-versioning Guide](MULTIVERSIONING) — preprocessor setup for multiple MC versions
 
 ## Modules
 
 ### altoclef
 
-- [Autojoin](Autojoin------) — auto-joining minigames on servers
+- [Autojoin](altoclef__features__AUTOJOIN) — auto-joining minigames on servers
 
-## AI Development-Guidement
+## AI Development
 
-- [Progress](Progress) — current AI task progress (IPI methodology)
-- [AI Docs Format](AI-Progress-Documentation) — how progress files are structured
+- [Progress](ai__progress) — current AI task progress (IPI methodology)
+- [AI Docs Format](ai__readme) — how progress files are structured

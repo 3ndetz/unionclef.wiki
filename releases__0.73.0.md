@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.73.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.73.0.md)
-
-
-
+> Source: [docs/releases/0.73.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.73.0.md)
 
 ## The End had never been tested, and the excuse for that was two rcon commands old
 

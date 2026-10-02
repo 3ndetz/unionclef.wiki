@@ -1,0 +1,129 @@
+> Source: [docs/migrations/1.21.11.md](https://github.com/3ndetz/unionclef/blob/main/docs/migrations/1.21.11.md)
+
+# Migration: MC 1.21.1 → 1.21.11
+
+⛔ STALE, FLAGGED 2026-09-01: every numbered section below still reads "NOT STARTED", directly
+contradicting the "Status" block two lines down ("Fixed: ~100") in the same file — and both are
+now moot either way. 1.21.11 has been the primary working branch since the "1.21.11 → main" merge
+(2026-07-23, `AGENTS.md`), the mod has compiled and run on it through weeks of live testing since
+(see `TODOS.md`'s entire G-1.x/G-2 sections), and this doc's central claimed blocker does not
+hold: `Entity.getPos()` — described here as "removed/renamed in 1.21.11 (~40 errors) — NOT
+STARTED" — is used bare, with no `//#if MC >= 12111` gate at all, throughout current source (e.g.
+`MobDefenseChain.java:816,1118`). Whatever compile problem this file was tracking, it was not
+solved by the 100-gate plan sketched below — the migration went a different, apparently much
+simpler route (most likely: settling on a yarn 1.21.11 build where the method was never actually
+renamed, making most of this list a non-issue). Kept as a historical record of an early, abandoned
+migration attempt; do not treat any "NOT STARTED" line below as a live blocker without checking
+the current source first, the way this note just did for item 1.
+
+Tracking all compile errors when building altoclef + tungsten for MC 1.21.11.
+Source on disk targets 1.21.1 (mainProject). Preprocessor generates 1.21.11 code.
+Each fix uses `//#if MC >= 12111` gates — must NOT break 1.21.1 backwards compat.
+
+## Status
+
+Total errors: ~100
+Fixed: ~100 (all gated)
+Remaining: compile and verify
+
+## 1. Entity.getPos() → ? (~40 errors) — NOT STARTED
+
+`Entity.getPos()` removed/renamed in 1.21.11.
+Need to find the replacement method name in yarn 1.21.11 mappings.
+
+**Files affected:**
+- MobDefenseChain.java (4)
+- GoalRunAwayFromEntities.java (1)
+- MLGBucketFallChain.java (3)
+- WorldSurvivalChain.java (2)
+- EntityTracker.java (7)
+- BlockScanner.java (5)
+- Butler.java (2)
+- LookHelper.java (2)
+- GestureTask.java (6)
+- DefaultGoToDimensionTask.java (1)
+- ThreatTable.java (4)
+- AbstractObjectBlacklist.java (1)
+- EntityLocateBlacklist.java (1)
+- MLGBucketTask.java (7)
+- MovementProgressChecker.java (1)
+- Py4jEntryPoint.java (3)
+
+## 2. Entity.getWorld() → ? (~5 errors) — NOT STARTED
+
+- BlockScanner.java (1)
+- LookHelper.java (1)
+- (tungsten files already handled via srcDir)
+
+## 3. DimensionType.ultrawarm() → ? (3 errors) — NOT STARTED
+
+- WorldSurvivalChain.java (1)
+- MLGBucketTask.java (2)
+
+## 4. PlayerInventory fields now private (3 errors) — NOT STARTED
+
+`PlayerInventory.main`, `.armor`, `.offHand`, `.selectedSlot` — private in 1.21.11.
+
+- SlotHandler.java: `selectedSlot` (1)
+- InventorySubTracker.java: `main`, `armor`, `offHand` (3)
+
+## 5. ItemCooldownManager.isCoolingDown(Item) → isCoolingDown(ItemStack) (3 errors) — NOT STARTED
+
+- MobDefenseChain.java (2)
+- KillAura.java (1)
+- MLGBucketFallChain.java (1)
+
+## 6. ColorHelper.Argb removed (9 errors) — NOT STARTED
+
+- AltoClefTickChart.java (9)
+
+## 7. ToolItem/Equipment in SlotHandler (2 errors) — NOT STARTED
+
+Not caught by previous gates — SlotHandler uses these classes directly.
+- SlotHandler.java: `instanceof ToolItem` (1), `instanceof Equipment` (1)
+
+## 8. Mouse/Screen API changes (4 errors) — NOT STARTED
+
+`mouseClicked(double,double,int)` → new signature in 1.21.11.
+- GameMenuTaskChain.java (4)
+
+## 9. Client disconnect API (3 errors) — NOT STARTED
+
+`client.disconnect()` → `client.disconnect(Text)` etc.
+- GameMenuTaskChain.java (3)
+
+## 10. Recipe API changes (4 errors) — NOT STARTED
+
+`CraftingRecipe.getResult()`, `.getIngredients()`, `RecipeManager` types changed.
+- CraftingRecipeTracker.java (4)
+
+## 11. DrawContext API changes (4 errors) — NOT STARTED
+
+`RenderLayer` → `RenderPipeline`, `getMatrices()` returns different type.
+- DrawContextWrapper.java (4)
+
+## 12. Misc API changes — NOT STARTED
+
+- AltoClef.java: `Session.getAccountType()` (1)
+- MobDefenseChain.java: `getEquippedItems()` (1)
+- Py4jEntryPoint.java: `takeScreenshot()` signature, `getBytes()`, `getHandItems()` (4)
+
+## 13. Item class deletions (previously gated) — DONE
+
+- [x] SwordItem — gated in KillAura, MobDefenseChain, AbstractKillEntityTask
+- [x] ToolItem — gated in DepositCommand, ToolMaterialVer
+- [x] MiningToolItem — gated in MiningToolItemAccessor, ItemHelper, MineAndCollectTask
+- [x] PickaxeItem — gated in ItemHelper
+- [x] Equipment — gated in EquipCommand
+- [x] ToolMaterials — gated in ToolMaterialVer
+
+## 14. Tungsten DrawMode — DONE
+
+- [x] VertexFormat.DrawMode package moved to com.mojang.blaze3d.vertex
+
+## Open questions
+
+- What is `Entity.getPos()` renamed to in 1.21.11 yarn? Need to check mappings.
+- What replaced `ColorHelper.Argb`?
+- What is the new `mouseClicked` signature?
+- What replaced `PlayerInventory.main` field access?

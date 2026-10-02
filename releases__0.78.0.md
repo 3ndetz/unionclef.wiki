@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.78.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.78.0.md)
-
-
-
+> Source: [docs/releases/0.78.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.78.0.md)
 
 ## The bot was not being out-fought, it was being out-ticked
 

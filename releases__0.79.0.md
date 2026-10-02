@@ -1,26 +1,23 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.79.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.79.0.md)
-
-
-
+> Source: [docs/releases/0.79.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.79.0.md)
 
 ## A grave permanently taught the pathfinder not to break cobblestone slabs
 
-`ConstructGraveTask` protects a few block types from the pathfinder while it builds, and Release-Guides
+`ConstructGraveTask` protects a few block types from the pathfinder while it builds, and releases
 them afterwards. The two lists were written by hand and had drifted:
 
-| protected | Release-Guided |
+| protected | released |
 |---|---|
 | `COBBLESTONE` | `COBBLESTONE` |
 | `OAK_SIGN` | `OAK_SIGN` |
 | **`COBBLESTONE_SLAB`** | `SMOOTH_STONE_SLAB` |
 | `SMOOTH_STONE_SLAB` | **`STONE_SLAB`** |
 
-So the slab it actually added was never Release-Guided — the pathfinder refused to break cobblestone slabs
-for the rest of the session — and the one it Release-Guided had never been added. There is now **one** list,
+So the slab it actually added was never released — the pathfinder refused to break cobblestone slabs
+for the rest of the session — and the one it released had never been added. There is now **one** list,
 used by both calls, because two hand-written lists that must stay in step do not.
 
 Found by encapsulating the thing rather than by looking for it, which is the argument for the rest of
-this Release-Guide.
+this release.
 
 ## G-0b: altoclef stops reaching into the pathfinder's object model for its own policy
 

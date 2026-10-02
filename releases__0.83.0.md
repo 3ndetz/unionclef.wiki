@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.83.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.83.0.md)
-
-
-
+> Source: [docs/releases/0.83.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.83.0.md)
 
 ## You cannot outrun an arrow, and the defence chain had been trying to for as long as the course existed
 
@@ -45,7 +42,7 @@ tungsten takes the legs (`mdTung` 38–75). The only one left is `min_hp >= 19.0
 A correction worth recording, because it nearly became a claim: the skeleton was **already** dying
 in the before-arm, and `mdTung` already read 57–115 there. The `mdTung=0` / `kaTung=0` readings this
 bug was chased with came from *older builds*, before the airborne fix below and the strike band in
-0.82.0. Both arms kill it and both reach striking distance; the only thing this Release-Guide moves on
+0.82.0. Both arms kill it and both reach striking distance; the only thing this release moves on
 that course is damage taken.
 
 ## A hop is not a fall, and the interact gate vetoed every jump

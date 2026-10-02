@@ -1,12 +1,9 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/base.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/base.md)
-
-
-
+> Source: [docs/releases/base.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/base.md)
 
 ## Installation
 
-1. Install [Fabric Loader](https://fabricmc.net/) for the Minecraft version listed in the Release-Guide title
-2. Drop the Release-Guide JAR into your `.minecraft/mods/` folder
+1. Install [Fabric Loader](https://fabricmc.net/) for the Minecraft version listed in the release title
+2. Drop the release JAR into your `.minecraft/mods/` folder
 3. Launch Minecraft
 
 No separate mods install needed — everything is bundled into the main UnionClef JAR. If you see a separate `tungsten-**.jar`, do not install it next to UnionClef: UnionClef already contains it.

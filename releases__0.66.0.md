@@ -1,11 +1,8 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.66.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.66.0.md)
-
-
-
+> Source: [docs/releases/0.66.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.66.0.md)
 
 ## 0.66.0 — mobs fight on tungsten, and crafting stops needing the recipe book
 
-All three benches green at once, which is what this Release-Guide is for:
+All three benches green at once, which is what this release is for:
 
 | bench | result |
 |---|---|

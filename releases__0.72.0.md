@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.72.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.72.0.md)
-
-
-
+> Source: [docs/releases/0.72.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.72.0.md)
 
 ## The bot stood twenty-eight blocks from a crafting table and announced it was on its way
 
@@ -125,18 +122,18 @@ Worth naming: `nav_wall2` passed here at 10.0 fps, and it is one of the two cour
   cause, and it cost a session's worth of hunting through `docker stats` before anyone reread the
   reasoning sitting in the same file. Fix the wording, not the threshold.
   Worth knowing alongside it: the whole nav suite PASSES at 9.7–10.0 fps. The floor is calibrated on
-  the craft ladder's long rungs (smelt, mine, fell a tree within a window), not on How-the-bot-moves--the-engine-map, and a
+  the craft ladder's long rungs (smelt, mine, fell a tree within a window), not on navigation, and a
   PASS is valid at any frame rate — the guard only ever downgrades a FAILURE. So "below 14 the bot
   cannot perform" is true of the rungs and false of the walking.
 - **Clicks on empty slots in an open table** (`CLICK … cursor=empty target=empty`) appeared in the
   failing logs and not in the green ones. That may be a consequence of the same standing-still, or a
   separate defect. It is left open rather than assumed absolved.
-- **Release-Guide tags have been pointing at stale source, and this is the first one that does not.**
+- **Release tags have been pointing at stale source, and this is the first one that does not.**
   `build.gradle` sets `targetCommitish = "1.21.11"`, so GitHub creates the tag on that branch's head
   — while the work happens on `main`. The two had drifted by **717 commits**. The attached JAR is
   built from the working tree and so was always current; only the tag was wrong, which is why nobody
   noticed. If you checked out `v0.69.0`–`v0.71.0` to read the code behind these notes, you got source
   without the fixes they describe. The branch is fast-forwarded and the check is now part of
-  `docs/Release-Guide.md`.
+  `docs/RELEASE.md`.
 - `gradlew build` does not deploy. `deploy/deploy_jar.sh` is a separate step, and skipping it made a
   fix look like it had made things worse — on a binary that did not contain the fix.

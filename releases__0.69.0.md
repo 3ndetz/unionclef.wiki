@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.69.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.69.0.md)
-
-
-
+> Source: [docs/releases/0.69.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.69.0.md)
 
 ## One unreachable log used to cost you every block in the world
 
@@ -71,7 +68,7 @@ Craft ladder **10/10**, grown from four courses to ten:
 @get oak_log 4
 ```
 
-with a tree nearby and a second, unreachable log overhead. Before this Release-Guide, one log the bot
+with a tree nearby and a second, unreachable log overhead. Before this release, one log the bot
 could not reach was enough to stop it gathering anything at all.
 
 ## Known, and deliberately not fixed here

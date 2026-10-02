@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.20.4.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.20.4.md)
-
-
-
+> Source: [docs/releases/0.20.4.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.20.4.md)
 
 ## How to test
 

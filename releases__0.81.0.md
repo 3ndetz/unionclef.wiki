@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.81.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.81.0.md)
-
-
-
+> Source: [docs/releases/0.81.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.81.0.md)
 
 ## Approaching an entity had no mover, so reaching one was luck
 
@@ -46,7 +43,7 @@ they were written and gating on damage taken.
 All three shipped in 0.80.0 and none was the cause — worth stating, because each looked like it:
 
 - a `removed=DISCARDED` entity keeps its `getStack()`, so the failure path chased a ghost;
-- `_currentDrop` was never Release-Guided after blacklisting, so the task re-blacklisted its own cached
+- `_currentDrop` was never released after blacklisting, so the task re-blacklisted its own cached
   target — `Try 1920 / 3` on one live entity;
 - `TimeoutWanderTask`'s radius escalated 5, 10, 15, 20, 25 with nothing resetting it.
 

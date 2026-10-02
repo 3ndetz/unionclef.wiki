@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.77.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.77.0.md)
-
-
-
+> Source: [docs/releases/0.77.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.77.0.md)
 
 ## The builder is gone, and it was never building anything
 
@@ -26,7 +23,7 @@ only do nothing. Both are deleted, with their two remaining call sites and a `ge
 fetch in `EnterNetherPortalTask` that had no `.onLostControl()` on the end of it. **Nothing in
 altoclef touches `BuilderProcess` any more.** Imports of `baritone.*`: **18 → 14**.
 
-### Two corrections to what the last Release-Guide said about G-0
+### Two corrections to what the last release said about G-0
 
 **"All 18 remaining are LIVE code" was wrong.** Two of the four builder imports were in classes
 nothing calls — `PlaceBlockSchematic` and `ClearRegionTask`, checked across every module, the

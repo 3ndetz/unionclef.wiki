@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.80.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.80.0.md)
-
-
-
+> Source: [docs/releases/0.80.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.80.0.md)
 
 ## A retry limit of three was being exceeded by a factor of fourteen hundred
 

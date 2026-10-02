@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.21.1.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.21.1.md)
-
-
-
+> Source: [docs/releases/0.21.1.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.21.1.md)
 
 ## How to test
 
@@ -22,7 +19,7 @@ AltoCef (@prefix):
 
 ## Changes
 
-### Tungsten: synced with [upstream](https://github.com/Hackerokuz/Tungsten/Release-Guides/tag/Tungsten-BETA-1.0.0)
+### Tungsten: synced with [upstream](https://github.com/Hackerokuz/Tungsten/releases/tag/Tungsten-BETA-1.0.0)
 
 ### Tungsten: new rotations
 

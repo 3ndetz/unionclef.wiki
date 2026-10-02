@@ -1,11 +1,8 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.21.2.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.21.2.md)
-
-
-
+> Source: [docs/releases/0.21.2.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.21.2.md)
 
 ## Alpha — MC 1.21.11 migration + Tungsten upstream sync
 
-> **This is an alpha Release-Guide.** Core pathfinding works but may be less
+> **This is an alpha release.** Core pathfinding works but may be less
 > reliable than 0.21.x on 1.21.1. Some features need further testing.
 
 ## Changes
@@ -54,7 +51,7 @@ Kept our improvements over upstream:
 
 ### Build system
 
-- **GitHub Pre-Release-Guide** — `gradlew githubPreRelease-Guide` creates alpha Release-Guide
+- **GitHub Pre-Release** — `gradlew githubPreRelease` creates alpha release
   with unionclef + shredder + tungsten JARs
 - **Tungsten build.gradle** updated to MC 1.21.11, version BETA-1.0.0
 

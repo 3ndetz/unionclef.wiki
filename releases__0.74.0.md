@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.74.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.74.0.md)
-
-
-
+> Source: [docs/releases/0.74.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.74.0.md)
 
 ## The bot never picked up a weapon on this version, and the method that should have was empty
 
@@ -68,7 +65,7 @@ gave a clean verdict, which is the same reason the craft ladder judges the item 
 than the seconds it took. It also gates its own setup — "the bot started EMPTY-HANDED" is a criterion,
 so a kit that silently failed cannot make "it armed itself" pass by inheritance.
 
-This is now **RULE SIX** in the How-to-work-here: a course that hands the bot the finished state cannot test
+This is now **RULE SIX** in the checklist: a course that hands the bot the finished state cannot test
 how the bot reaches it, and "the suite is green" is not the same as "the suite covers it".
 
 ## Flight had no plan B, and the bot died standing still
@@ -178,7 +175,7 @@ oversight.** Everything the fix touches is combat — `KillAura`, `AbstractKillE
 edits are `@deposit` and `forceDeequipHitTool`, and no craft or nav course exercises either: the
 craft courses run with `spawn_monsters false`, so the aura path never engages at all. The host was
 also degrading through the session (9 fps down to 5.8), so a craft sweep would have returned mostly
-INVALIDs and cost an hour to say nothing. Stated here so the coverage of this Release-Guide is not
+INVALIDs and cost an hour to say nothing. Stated here so the coverage of this release is not
 overread.
 
 Two courses that needed retries in the previous sweep — `nav_gaps` and `nav_slime` — passed first

@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.21.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.21.0.md)
-
-
-
+> Source: [docs/releases/0.21.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.21.0.md)
 
 ## How to test
 
@@ -72,7 +69,7 @@ collisions differ from the 1.21 client.
   but block-space routing through slime still broken (A* can't plan
   "go down to go up" routes — documented in TUNGSTEN_SURFACES.md)
 - **Chat crash fix** — throttle stage change logs, route through mc.execute()
-- **Key sticking** — TriggerBot reset clears needsRelease-Guide flag
+- **Key sticking** — TriggerBot reset clears needsRelease flag
 
 ### Documentation
 

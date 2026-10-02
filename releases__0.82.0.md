@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.82.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.82.0.md)
-
-
-
+> Source: [docs/releases/0.82.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.82.0.md)
 
 ## A zombie was being fought as if its arm were as long as ours
 
@@ -15,7 +12,7 @@ exactly this case — and never read. They were two of **eleven** mob-combat con
 exactly once each in the whole repository: on their own declarations. The mob combat policy they
 describe did not exist; a zombie was fought with the player duelling code.
 
-This Release-Guide wires two of them.
+This release wires two of them.
 
 **Twelve runs an arm**, same stand, same day, exact `dmgTaken`:
 

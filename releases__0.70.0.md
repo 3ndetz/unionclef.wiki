@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.70.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.70.0.md)
-
-
-
+> Source: [docs/releases/0.70.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.70.0.md)
 
 ## Both suites green — nav 11/11 and craft 11/11
 
@@ -16,7 +13,7 @@ Two of those were recorded as red in this repo's own notes and are now corrected
 capped.
 
 Stated with its limits, because one run is not a rate: what makes it worth reporting is that it was
-a **back-to-back series** — the shape the How-the-bot-moves--the-engine-map notes warn degrades the stand, quoting a
+a **back-to-back series** — the shape the navigation notes warn degrades the stand, quoting a
 previous 6/10 — run while the same foreign load that held the craft ladder at 9-10 fps an hour
 earlier was still on the machine.
 

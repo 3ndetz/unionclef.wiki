@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.76.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.76.0.md)
-
-
-
+> Source: [docs/releases/0.76.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.76.0.md)
 
 ## The bot kept backing out of fights to use a bow it did not have
 
@@ -134,7 +131,7 @@ longer does. Measured per course, on the same jar:
 
 The ordering is not the ordering of the effect, on any of the three. So the fix reliably removes
 the behaviour it targets, and something else decides who wins the trade. Worth saying plainly,
-because the tempting version of this Release-Guide note — "removed a defect, courses improved" — would
+because the tempting version of this release note — "removed a defect, courses improved" — would
 imply a dose-response that the numbers do not show.
 
 It also killed an assumption of mine that had been registered in writing before the run: *"edge_duel
@@ -163,7 +160,7 @@ was disabled, a high reading now means the opposite of what the name suggests: t
 in the trade. Misread exactly that way during this work, off `115/45/65`, which would have aimed a
 fix at a mechanism already fixed in the same file.
 
-**Every "the bot loses a symmetric duel" figure from before this Release-Guide is suspect.** The duel
+**Every "the bot loses a symmetric duel" figure from before this release is suspect.** The duel
 victim is pinned to `combatReachControl=false`, so it never entered that block and never carried
 the retreat. The bot did. The duels were not symmetric — one side had a handicap — which includes
 the `4:4, 4:6, 4:4, 3:4` series and the "distance tuning is exhausted" verdict above it.
@@ -195,7 +192,7 @@ healthy baseline.
 **That guard then had a hole of its own, in the same place twice.** It inspected the FIRST attempt,
 while the flake retry replaces the result afterwards — so a retry's frame rate was never looked at,
 and a retry is precisely where a "passed on the second go" verdict comes from. Caught in the sweep
-that was meant to certify this Release-Guide: `narrow_bridge_duel` failed 11:15 at 28.8 fps, retried at
+that was meant to certify this release: `narrow_bridge_duel` failed 11:15 at 28.8 fps, retried at
 9.9, came back 17:11, and a clean PASS went into the summary. On that course it matters more than
 elsewhere, because starvation there flatters the bot systematically — the discarded 10 fps series
 read as the best result of the session, and now the best single run of the next one was again the

@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.71.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.71.0.md)
-
-
-
+> Source: [docs/releases/0.71.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.71.0.md)
 
 ## The bot gets out of water and lava again — and picks water over dry land
 
@@ -42,7 +39,7 @@ own arena), a false green (the spawn point satisfied its exit condition), and on
 corroborated wrong finding** — three independent witnesses agreeing that lava escape was dead while
 the task runner was simply switched off, because the course issued no command.
 
-That last one is now RULE TWO in the How-to-work-here: `TaskRunner.tick()` opens with `if (!active)
+That last one is now RULE TWO in the checklist: `TaskRunner.tick()` opens with `if (!active)
 return;`, so an idle bot ticks **no** chains at all. Agreement between witnesses is not truth when
 they share a hidden assumption.
 

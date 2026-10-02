@@ -1,11 +1,8 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.75.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.75.0.md)
-
-
-
+> Source: [docs/releases/0.75.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.75.0.md)
 
 ## Four capabilities were dead, and every suite was green
 
-This Release-Guide is the flee/dodge half of the baritone port. Along the way it found four things the
+This release is the flee/dodge half of the baritone port. Along the way it found four things the
 bot was not doing at all — none of which any course could see, because a task that produces an
 untranslatable goal fails silently: it returns, the chain ticks, the debug string says something
 plausible, and the body never moves.
@@ -52,7 +49,7 @@ yield Criterion("bot survived", ctx.deaths == 0, f"deaths={ctx.deaths}")
 
 `ctx.deaths` is a **method**. This compared a bound method object to `0` — always false — and
 printed `<bound method Ctx.deaths of ...>` as its detail, which is how it was spotted. The mirror
-image of a check that cannot fail, in a suite written the same day the How-to-work-here gained a rule
+image of a check that cannot fail, in a suite written the same day the checklist gained a rule
 about exactly that. Swept the whole bench for the shape: `self_falls` and `freeze_windows` are
 fields and are used correctly everywhere; `deaths` is the only method used bare, and this was its
 only bad site. Confirmed fixed in a live run — the detail now reads `deaths=0`.
@@ -82,7 +79,7 @@ on an earlier attempt.
 
 ## Known
 
-- **The dragon-fight steering fix cannot be demonstrated by `end_dragon`,** and this Release-Guide does
+- **The dragon-fight steering fix cannot be demonstrated by `end_dragon`,** and this release does
   not claim it. The course still records `200.0 -> 200.0`. The cause is the one written down in
   0.73.0's notes: a dragon summoned into a world with no `EnderDragonFight` never PERCHES, and both
   strategies wait on the perch, so the phase the steering belongs to is never entered. A real

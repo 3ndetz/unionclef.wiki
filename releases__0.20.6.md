@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.20.6.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.20.6.md)
-
-
-
+> Source: [docs/releases/0.20.6.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.20.6.md)
 
 ## How to test
 
@@ -66,7 +63,7 @@ drift that caused path failures on parkour.
   fixes pathfinder searching for targets "in the air" (sneaking on edge)
 
 **Documentation:**
-- Multi-versioning-Guide.md: tungsten/shredder preprocessor TODO
+- MULTIVERSIONING.md: tungsten/shredder preprocessor TODO
 - Simulation audit archived in docs/ai/archive/
 
 ### Shredder: jump bridge rewrite (experimental)

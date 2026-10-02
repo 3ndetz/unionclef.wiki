@@ -1,7 +1,4 @@
-> Source: [https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.68.0.md](https://github.com/3ndetz/unionclef/blob/main/Release-Guides/0.68.0.md)
-
-
-
+> Source: [docs/releases/0.68.0.md](https://github.com/3ndetz/unionclef/blob/main/docs/releases/0.68.0.md)
 
 ## Smelting works again — and it had never worked on 1.21.11
 
@@ -81,7 +78,7 @@ iron_ingot 1`.
 ```
 
 with logs, cobblestone, raw iron and coal in the pack. The bot should craft a table, craft a
-furnace, place it, load fuel and ore, and take the ingot out. Before this Release-Guide it built no
+furnace, place it, load fuel and ore, and take the ingot out. Before this release it built no
 furnace at all.
 
 ```
